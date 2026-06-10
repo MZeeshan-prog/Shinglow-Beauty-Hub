@@ -4,6 +4,7 @@ import { MapPin, Phone, Star, Clock, ChevronRight, Scissors, Sparkles, Droplets,
 import { Button } from "@/components/ui/button";
 
 const PHONE_NUMBER = "03077755987";
+const WHATSAPP_URL = "https://wa.me/923077755987?text=Hi%20Shinglow!%20I'd%20like%20to%20book%20an%20appointment.";
 const ADDRESS = "49 D College Rd, near Ameer Chowk, Block D PCSIR Staff Colony, Lahore 54770, Pakistan";
 
 const SERVICES = [
@@ -71,7 +72,7 @@ export default function Home() {
           </div>
           <Button 
             className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-6 shadow-md hover:shadow-lg transition-all"
-            onClick={() => window.open(`tel:${PHONE_NUMBER}`)}
+            onClick={() => window.open(WHATSAPP_URL, "_blank")}
             data-testid="button-nav-book"
           >
             Book Now
@@ -81,7 +82,9 @@ export default function Home() {
 
       {/* Floating Action Button */}
       <motion.a
-        href={`tel:${PHONE_NUMBER}`}
+        href={WHATSAPP_URL}
+        target="_blank"
+        rel="noreferrer"
         className="fixed bottom-8 right-8 z-50 bg-primary text-primary-foreground p-4 rounded-full shadow-xl hover:shadow-2xl transition-all hover:scale-105 flex items-center gap-2"
         initial={{ scale: 0, opacity: 0 }}
         animate={{ scale: scrolled ? 1 : 0, opacity: scrolled ? 1 : 0 }}
@@ -140,7 +143,7 @@ export default function Home() {
             <Button 
               size="lg" 
               className="bg-primary hover:bg-primary/90 text-primary-foreground text-lg px-8 py-6 rounded-none font-serif tracking-widest shadow-xl"
-              onClick={() => window.open(`tel:${PHONE_NUMBER}`)}
+              onClick={() => window.open(WHATSAPP_URL, "_blank")}
               data-testid="button-hero-book"
             >
               RESERVE YOUR TIME
@@ -312,7 +315,7 @@ export default function Home() {
               <Button 
                 size="lg" 
                 className="mt-12 bg-secondary hover:bg-secondary/90 text-foreground text-lg px-8 py-6 rounded-none font-serif tracking-widest w-full md:w-auto"
-                onClick={() => window.open(`tel:${PHONE_NUMBER}`)}
+                onClick={() => window.open(WHATSAPP_URL, "_blank")}
                 data-testid="button-contact-book"
               >
                 BOOK YOUR APPOINTMENT
