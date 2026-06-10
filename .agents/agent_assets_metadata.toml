@@ -1,0 +1,14 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "2g6qYrgC6dwgmjwDz0z-r"
+uri = "file://artifacts/shinglow-salon/public/hero.png"
+type = "image"
+title = "Cinematic luxury salon interior"
+
+[[generated]]
+id = "7j7NWGvCy3dTfFnvsNJyZ"
+uri = "file://artifacts/shinglow-salon/public/about.png"
+type = "image"
+title = "Elegant female salon owner"
